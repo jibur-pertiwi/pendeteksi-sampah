@@ -381,3 +381,153 @@ h1 span {
 @media (prefers-reduced-motion: no-preference) {
   .panel, .metric-card, .button { will-change: transform; }
 }
+
+/* ===== NAVY BLUE COLOR THEME ===== */
+
+:root {
+  --bg: #081426;
+  --surface: #10213a;
+  --surface-2: #0c1b30;
+  --surface-3: #193253;
+
+  --line: rgba(120, 170, 220, .14);
+  --line-strong: rgba(120, 170, 220, .27);
+
+  --text: #edf5ff;
+  --muted: #a0b4cc;
+  --muted-2: #7188a5;
+
+  --accent: #60a5fa;
+  --accent-strong: #3b82f6;
+  --blue: #93c5fd;
+  --danger: #ff777f;
+}
+
+/* Background */
+body {
+  background:
+    radial-gradient(ellipse at 12% -8%, rgba(59, 130, 246, .18), transparent 34rem),
+    radial-gradient(ellipse at 90% 15%, rgba(96, 165, 250, .09), transparent 30rem),
+    var(--bg);
+}
+
+/* Brand */
+.brand-mark {
+  color: var(--accent);
+  background: rgba(96, 165, 250, .09);
+  border-color: rgba(96, 165, 250, .25);
+}
+
+.brand-copy strong span,
+h1 span,
+.eyebrow,
+.path-prefix,
+.range-label output,
+.detection-score {
+  color: var(--accent);
+}
+
+/* Status */
+.status-strip {
+  background: linear-gradient(100deg, rgba(96, 165, 250, .09), var(--surface) 55%);
+  border-color: rgba(96, 165, 250, .2);
+}
+
+.status-pill,
+.count-badge {
+  color: var(--accent);
+  background: rgba(96, 165, 250, .09);
+  border-color: rgba(96, 165, 250, .2);
+}
+
+.status-indicator.is-ready {
+  background: var(--accent);
+  box-shadow: 0 0 12px rgba(96, 165, 250, .6);
+}
+
+/* Panels */
+.panel {
+  background: linear-gradient(145deg, #142945, #0d1b30);
+}
+
+/* Camera */
+.preview-stage {
+  background: #050e1d;
+  border-color: rgba(96, 165, 250, .2);
+}
+
+.empty-icon {
+  color: var(--accent);
+  background: rgba(96, 165, 250, .09);
+  border-color: rgba(96, 165, 250, .2);
+}
+
+/* Buttons */
+.button-primary {
+  color: #07182c;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.button-primary:not(:disabled):hover {
+  background: #93c5fd;
+  border-color: #93c5fd;
+}
+
+.button-secondary:not(:disabled):hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Metrics */
+.metric-card {
+  background: var(--surface-2);
+}
+
+/* Inputs */
+.path-field:focus-within,
+.select-field:focus {
+  border-color: var(--accent);
+}
+
+/* File upload */
+.file-drop > svg {
+  color: var(--accent);
+}
+
+.file-drop:hover {
+  background: rgba(96, 165, 250, .05);
+  border-color: var(--accent);
+}
+
+/* Detection */
+.detection-item:hover {
+  background: rgba(96, 165, 250, .04);
+}
+
+.detection-swatch {
+  box-shadow: 0 0 8px rgba(96, 165, 250, .3);
+}
+
+/* Links */
+.text-link:hover,
+.inline-link {
+  color: var(--accent);
+}
+
+/* Decorative corners */
+.preview-corner.top-left,
+.preview-corner.top-right,
+.preview-corner.bottom-left,
+.preview-corner.bottom-right {
+  border-color: var(--accent);
+}
+
+/* Scrollbar */
+* {
+  scrollbar-color: #315782 transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #315782;
+}
