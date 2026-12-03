@@ -7,7 +7,7 @@ import { YOLO, annotate } from "@ultralytics/yolo";
  * project site (including repositories served below /<repository-name>/).
  */
 const CONFIG = Object.freeze({
-  defaultModelPath: "models/best.onnx",
+  defaultModelPath: "models/yolo26.onnx",
   defaultConfidence: 0.25,
   annotation: {
     lineWidth: 3,
