@@ -201,8 +201,9 @@ async function loadModel() {
   elements.modelState.textContent = "LOADING MODEL";
 
   try {
-    const modelSource = new URL(CONFIG.defaultModelPath, import.meta.url).href;
-
+    const selectedFile = elements.modelFile.files?.[0];
+const typedPath = elements.modelPath.value.trim() || CONFIG.defaultModelPath;
+const modelSource = selectedFile || new URL(typedPath.replace(/^\.\//, ""), import.meta.url).href;
     // Automatic device selection prefers WebGPU when available and falls back to CPU/WASM.
     const loadedModel = await YOLO.load(modelSource, { device: "auto" });
     state.model = loadedModel;
@@ -804,5 +805,5 @@ elements.confidenceValue.value = CONFIG.defaultConfidence.toFixed(2);
 elements.confidenceValue.textContent = CONFIG.defaultConfidence.toFixed(2);
 // Otomatis memuat model JIBUR saat website dibuka
 elements.modelPath.value = CONFIG.defaultModelPath;
-loadModel();
+clearDetections();
 
